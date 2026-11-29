@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vishalvaibhav2755-afk/github.com-vishalvaibhav2755-afk-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/vishalvaibhav2755-afk/github.com-vishalvaibhav2755-afk-DSA/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/vishalvaibhav2755-afk/github.com-vishalvaibhav2755-afk-DSA/tree/master/0414-third-maximum-number) |
+| [0485-max-consecutive-ones](https://github.com/vishalvaibhav2755-afk/github.com-vishalvaibhav2755-afk-DSA/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/vishalvaibhav2755-afk/github.com-vishalvaibhav2755-afk-DSA/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/vishalvaibhav2755-afk/github.com-vishalvaibhav2755-afk-DSA/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/vishalvaibhav2755-afk/github.com-vishalvaibhav2755-afk-DSA/tree/master/0977-squares-of-a-sorted-array) |
